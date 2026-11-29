@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 01:15:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:16:06 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello! It's the weekend. No school today! Here's your weather for Sunday, November 29. Sunday. A slow and cosy sort of day. In Shanghai today, expect it to be glorious and sunny. The warmest part of the day will be 15 degrees, and the coolest 3. It will feel just right out there. Rain is very unlikely today. The sun goes down at 4:51 this evening, about 1 minutes earlier than yesterday. Can you feel the days getting shorter? It's very cold. Please wear your warm coat, hat and gloves! As for tomorrow, expect it to be sunny from start to finish, with a high of 21 degrees. Here's a question: what would you like to eat for dinner tonight? And that's it for today's weather. Have a lovely time!</description>
-      <itunes:summary>Hello! It's the weekend. No school today! Here's your weather for Sunday, November 29. Sunday. A slow and cosy sort of day. In Shanghai today, expect it to be glorious and sunny. The warmest part of the day will be 15 degrees, and the coolest 3. It will feel just right out there. Rain is very unlikely today. The sun goes down at 4:51 this evening, about 1 minutes earlier than yesterday. Can you feel the days getting shorter? It's very cold. Please wear your warm coat, hat and gloves! As for tomorrow, expect it to be sunny from start to finish, with a high of 21 degrees. Here's a question: what would you like to eat for dinner tonight? And that's it for today's weather. Have a lovely time!</itunes:summary>
-      <pubDate>Sun, 29 Nov 2026 01:14:49 +0800</pubDate>
+      <description>Hello there! Here's your weather for Monday, November 30. It's Monday, the start of a brand new week. Looking outside in Shanghai, today will be full of sunshine. The high will be 21 degrees, and the low will be 9 degrees. It should feel pleasantly mild. You probably won't need a raincoat today. Did you know today is day 334 of the year? There are 31 days to go until the new one. A great day for the garden, or for drawing with chalk outside. And here's a look ahead: tomorrow will be quite foggy, with a high of 22 degrees. This week our theme is lights. Notice all the lights on the way home. That's your weather. Have a wonderful day!</description>
+      <itunes:summary>Hello there! Here's your weather for Monday, November 30. It's Monday, the start of a brand new week. Looking outside in Shanghai, today will be full of sunshine. The high will be 21 degrees, and the low will be 9 degrees. It should feel pleasantly mild. You probably won't need a raincoat today. Did you know today is day 334 of the year? There are 31 days to go until the new one. A great day for the garden, or for drawing with chalk outside. And here's a look ahead: tomorrow will be quite foggy, with a high of 22 degrees. This week our theme is lights. Notice all the lights on the way home. That's your weather. Have a wonderful day!</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 01:15:53 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="366048" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="329040" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
