@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 01:16:06 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:45:54 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello there! Here's your weather for Monday, November 30. It's Monday, the start of a brand new week. Looking outside in Shanghai, today will be full of sunshine. The high will be 21 degrees, and the low will be 9 degrees. It should feel pleasantly mild. You probably won't need a raincoat today. Did you know today is day 334 of the year? There are 31 days to go until the new one. A great day for the garden, or for drawing with chalk outside. And here's a look ahead: tomorrow will be quite foggy, with a high of 22 degrees. This week our theme is lights. Notice all the lights on the way home. That's your weather. Have a wonderful day!</description>
-      <itunes:summary>Hello there! Here's your weather for Monday, November 30. It's Monday, the start of a brand new week. Looking outside in Shanghai, today will be full of sunshine. The high will be 21 degrees, and the low will be 9 degrees. It should feel pleasantly mild. You probably won't need a raincoat today. Did you know today is day 334 of the year? There are 31 days to go until the new one. A great day for the garden, or for drawing with chalk outside. And here's a look ahead: tomorrow will be quite foggy, with a high of 22 degrees. This week our theme is lights. Notice all the lights on the way home. That's your weather. Have a wonderful day!</itunes:summary>
-      <pubDate>Mon, 30 Nov 2026 01:15:53 +0800</pubDate>
+      <description>Hi there! It's Tuesday, December 1. Time for the weather! Tuesday already. Well done for a good start! In Shanghai today, expect it to be part sun and part cloud. The high will be 23 degrees, and the low will be 10 degrees. It should feel gently warm all day. There is almost no chance of rain today. There are 23 days to go until a special day. Can you guess which one? See if you can spot some flowers or bees while you are out today. Looking ahead to tomorrow, it will be damp with light drizzle, reaching 22 degrees. This week we are thinking about lights. Anything new today? And that's it for today's weather. Have a lovely time!</description>
+      <itunes:summary>Hi there! It's Tuesday, December 1. Time for the weather! Tuesday already. Well done for a good start! In Shanghai today, expect it to be part sun and part cloud. The high will be 23 degrees, and the low will be 10 degrees. It should feel gently warm all day. There is almost no chance of rain today. There are 23 days to go until a special day. Can you guess which one? See if you can spot some flowers or bees while you are out today. Looking ahead to tomorrow, it will be damp with light drizzle, reaching 22 degrees. This week we are thinking about lights. Anything new today? And that's it for today's weather. Have a lovely time!</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 05:45:37 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="329040" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="335664" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
