@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 05:50:55 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:34:16 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello, and welcome! Welcome to your weather report for Wednesday, December 2. It's Wednesday, right in the middle of the week. Here in Shanghai, the day will be dull and cloudy. Temperatures will go up to 23 degrees, with a low of 16. It will feel lovely and warm. There is a 51 percent chance of rain. Here's something to notice: today is almost exactly as warm as yesterday. Two days the same in a row! Don't forget your umbrella today! As for tomorrow, expect it to be a little bit rainy, with a high of 22 degrees. Keep lights in mind today. That's your weather report. See you tomorrow!</description>
-      <itunes:summary>Hello, and welcome! Welcome to your weather report for Wednesday, December 2. It's Wednesday, right in the middle of the week. Here in Shanghai, the day will be dull and cloudy. Temperatures will go up to 23 degrees, with a low of 16. It will feel lovely and warm. There is a 51 percent chance of rain. Here's something to notice: today is almost exactly as warm as yesterday. Two days the same in a row! Don't forget your umbrella today! As for tomorrow, expect it to be a little bit rainy, with a high of 22 degrees. Keep lights in mind today. That's your weather report. See you tomorrow!</itunes:summary>
-      <pubDate>Wed, 02 Dec 2026 05:50:43 +0800</pubDate>
+      <description>Hello! Lovely to see you. Here's your weather for Thursday, December 3. It's Thursday, almost the end of the week. Looking outside in Shanghai, today will be dull and cloudy. The warmest part of the day will be 20 degrees, and the coolest 13. It should feel pleasantly mild. You probably won't need a raincoat today. The sun goes down at 4:51 this evening, about 1 minutes earlier than yesterday. Can you feel the days getting shorter? A good day to ride your bike, with no hot sun in your eyes. And here's a look ahead: tomorrow will be a little bit rainy, with a high of 20 degrees. Have you thought any more about lights? That's all from the weather desk. Enjoy your day!</description>
+      <itunes:summary>Hello! Lovely to see you. Here's your weather for Thursday, December 3. It's Thursday, almost the end of the week. Looking outside in Shanghai, today will be dull and cloudy. The warmest part of the day will be 20 degrees, and the coolest 13. It should feel pleasantly mild. You probably won't need a raincoat today. The sun goes down at 4:51 this evening, about 1 minutes earlier than yesterday. Can you feel the days getting shorter? A good day to ride your bike, with no hot sun in your eyes. And here's a look ahead: tomorrow will be a little bit rainy, with a high of 20 degrees. Have you thought any more about lights? That's all from the weather desk. Enjoy your day!</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 00:34:00 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="303264" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="329040" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
