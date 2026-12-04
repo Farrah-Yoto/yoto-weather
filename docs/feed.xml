@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 04:50:53 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:31:48 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello! Ready for today? Let's find out what the weather is like on this Friday, December 4. Friday at last. One more day and it's the weekend. Today in Shanghai, it will be a little bit rainy. The high will be 21 degrees, and the low will be 13 degrees. Comfortable enough to forget about the weather altogether. Rain is very unlikely today. Did you know today is day 338 of the year? There are 27 days to go until the new one. Take your raincoat with you. Splashing is allowed! As for tomorrow, expect it to be damp with light drizzle, with a high of 26 degrees. What would you tell a friend about lights? That's all from the weather desk. Enjoy your day!</description>
-      <itunes:summary>Hello! Ready for today? Let's find out what the weather is like on this Friday, December 4. Friday at last. One more day and it's the weekend. Today in Shanghai, it will be a little bit rainy. The high will be 21 degrees, and the low will be 13 degrees. Comfortable enough to forget about the weather altogether. Rain is very unlikely today. Did you know today is day 338 of the year? There are 27 days to go until the new one. Take your raincoat with you. Splashing is allowed! As for tomorrow, expect it to be damp with light drizzle, with a high of 26 degrees. What would you tell a friend about lights? That's all from the weather desk. Enjoy your day!</itunes:summary>
-      <pubDate>Fri, 04 Dec 2026 04:50:41 +0800</pubDate>
+      <description>Hello there! Let's get started. Happy weekend! Welcome to your weather report for Saturday, December 5. It's Saturday, a whole day to do what you like. Shanghai is going to be damp with light drizzle today. The warmest part of the day will be 26 degrees, and the coolest 18. It should feel gently warm all day. There is a 67 percent chance of rain. There are 19 days to go until a special day. Can you guess which one? Pack your umbrella and your wellies! As for tomorrow, expect it to be drizzly, with a high of 27 degrees. Something to think about: what colour is today, do you think? And that's it for today's weather. Have a lovely time!</description>
+      <itunes:summary>Hello there! Let's get started. Happy weekend! Welcome to your weather report for Saturday, December 5. It's Saturday, a whole day to do what you like. Shanghai is going to be damp with light drizzle today. The warmest part of the day will be 26 degrees, and the coolest 18. It should feel gently warm all day. There is a 67 percent chance of rain. There are 19 days to go until a special day. Can you guess which one? Pack your umbrella and your wellies! As for tomorrow, expect it to be drizzly, with a high of 27 degrees. Something to think about: what colour is today, do you think? And that's it for today's weather. Have a lovely time!</itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 01:31:32 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="347616" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="332352" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
