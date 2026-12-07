@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 01:32:21 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:15:12 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,9 +21,9 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello there! It's Monday, December 7. Time for the weather! It's Monday, the start of a brand new week. Shanghai is going to be thundery today. The warmest part of the day will be 25 degrees, and the coolest 13. A warm one, but nothing too fierce. The chance of rain is 67 percent. The sun goes down at 4:51 this evening, about 1 minutes earlier than yesterday. Can you feel the days getting shorter? Remember to take an umbrella with you! And here's a look ahead: tomorrow will be a little bit rainy, with a high of 13 degrees. This week our theme is giving. Think of something you could give that is not a thing. That's your weather report. See you tomorrow!</description>
-      <itunes:summary>Hello there! It's Monday, December 7. Time for the weather! It's Monday, the start of a brand new week. Shanghai is going to be thundery today. The warmest part of the day will be 25 degrees, and the coolest 13. A warm one, but nothing too fierce. The chance of rain is 67 percent. The sun goes down at 4:51 this evening, about 1 minutes earlier than yesterday. Can you feel the days getting shorter? Remember to take an umbrella with you! And here's a look ahead: tomorrow will be a little bit rainy, with a high of 13 degrees. This week our theme is giving. Think of something you could give that is not a thing. That's your weather report. See you tomorrow!</itunes:summary>
-      <pubDate>Mon, 07 Dec 2026 01:31:54 +0800</pubDate>
+      <description>Hi there! Let's find out what the weather is like on this Tuesday, December 8. It's Tuesday, and the week is getting going. Looking outside in Shanghai, today will be sunny with a few showers. It will reach 12 degrees, and drop down to 9 degrees. It will feel quite nippy, especially first thing. There is a 71 percent chance of rain. Did you know today is day 342 of the year? There are 23 days to go until the new one. Pack your umbrella and your wellies! And here's a look ahead: tomorrow will be a little bit rainy, with a high of 11 degrees. Think about giving today. Would you like to know more about it? And that's it for today's weather. Have a lovely time!</description>
+      <itunes:summary>Hi there! Let's find out what the weather is like on this Tuesday, December 8. It's Tuesday, and the week is getting going. Looking outside in Shanghai, today will be sunny with a few showers. It will reach 12 degrees, and drop down to 9 degrees. It will feel quite nippy, especially first thing. There is a 71 percent chance of rain. Did you know today is day 342 of the year? There are 23 days to go until the new one. Pack your umbrella and your wellies! And here's a look ahead: tomorrow will be a little bit rainy, with a high of 11 degrees. Think about giving today. Would you like to know more about it? And that's it for today's weather. Have a lovely time!</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 06:14:54 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
       <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="334224" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
