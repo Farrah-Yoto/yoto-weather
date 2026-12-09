@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 04:59:53 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:13:25 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello, and welcome! Here's your weather for Wednesday, December 9. It's Wednesday, right in the middle of the week. Today in Shanghai, it will be damp with light drizzle. It will reach 10 degrees, and drop down to 7 degrees. It will feel quite nippy, especially first thing. Rain is about 78 percent likely today. There are 15 days to go until a special day. Can you guess which one? Don't forget your umbrella today! And here's a look ahead: tomorrow will be dull and cloudy, with a high of 9 degrees. One more day of thinking about giving. What stands out? And that's the weather. Have a brilliant day!</description>
-      <itunes:summary>Hello, and welcome! Here's your weather for Wednesday, December 9. It's Wednesday, right in the middle of the week. Today in Shanghai, it will be damp with light drizzle. It will reach 10 degrees, and drop down to 7 degrees. It will feel quite nippy, especially first thing. Rain is about 78 percent likely today. There are 15 days to go until a special day. Can you guess which one? Don't forget your umbrella today! And here's a look ahead: tomorrow will be dull and cloudy, with a high of 9 degrees. One more day of thinking about giving. What stands out? And that's the weather. Have a brilliant day!</itunes:summary>
-      <pubDate>Wed, 09 Dec 2026 04:59:39 +0800</pubDate>
+      <description>Hello! Lovely to see you. Here's your weather for Thursday, December 10. It's Thursday, almost the end of the week. Today in Shanghai, it will be damp with light drizzle. It will reach 9 degrees, and drop down to 4 degrees. A bit parky today, as they say. The chance of rain is 28 percent. Here's something to notice: today is almost exactly as warm as yesterday. Two days the same in a row! Brrr, it's chilly. Don't forget your scarf! Looking ahead to tomorrow, it will be sunny with a few showers, reaching 11 degrees. Remember, our theme this week is giving. What have you noticed today? And that's it for today's weather. Have a lovely time!</description>
+      <itunes:summary>Hello! Lovely to see you. Here's your weather for Thursday, December 10. It's Thursday, almost the end of the week. Today in Shanghai, it will be damp with light drizzle. It will reach 9 degrees, and drop down to 4 degrees. A bit parky today, as they say. The chance of rain is 28 percent. Here's something to notice: today is almost exactly as warm as yesterday. Two days the same in a row! Brrr, it's chilly. Don't forget your scarf! Looking ahead to tomorrow, it will be sunny with a few showers, reaching 11 degrees. Remember, our theme this week is giving. What have you noticed today? And that's it for today's weather. Have a lovely time!</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 01:13:13 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="306288" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="349200" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
