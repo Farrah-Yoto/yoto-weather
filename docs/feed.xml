@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 02:17:17 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:55:04 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello there! It's Monday, December 14. Time for the weather! Monday again. Let's start the week well! Here in Shanghai, the day will be damp with light drizzle. The warmest part of the day will be 10 degrees, and the coolest 5. There's a real chill in the air today. The chance of rain is 98 percent. The wind will be picking up as well. Here's something to notice: today is about 3 degrees cooler than yesterday. Will you need an extra layer? Don't forget your umbrella today! And here's a look ahead: tomorrow will be damp with light drizzle, with a high of 8 degrees. This week our theme is writing and letters. Letters make words, and words carry ideas. And that's the weather. Have a brilliant day!</description>
-      <itunes:summary>Hello there! It's Monday, December 14. Time for the weather! Monday again. Let's start the week well! Here in Shanghai, the day will be damp with light drizzle. The warmest part of the day will be 10 degrees, and the coolest 5. There's a real chill in the air today. The chance of rain is 98 percent. The wind will be picking up as well. Here's something to notice: today is about 3 degrees cooler than yesterday. Will you need an extra layer? Don't forget your umbrella today! And here's a look ahead: tomorrow will be damp with light drizzle, with a high of 8 degrees. This week our theme is writing and letters. Letters make words, and words carry ideas. And that's the weather. Have a brilliant day!</itunes:summary>
-      <pubDate>Mon, 14 Dec 2026 02:17:03 +0800</pubDate>
+      <description>Hi there! Here is your weather report for Tuesday, December 15. It's Tuesday, and the week is getting going. Here in Shanghai, the day will be grey from start to finish. The warmest part of the day will be 7 degrees, and the coolest 4. There's a real chill in the air today. The chance of rain is 13 percent. The sun goes down at 4:52 this evening, at almost exactly the same time as yesterday. Brrr, it's chilly. Don't forget your scarf! As for tomorrow, expect it to be snowy, with a high of 5 degrees. Still thinking about writing and letters this week. Has anything surprised you? That's your weather report. See you tomorrow!</description>
+      <itunes:summary>Hi there! Here is your weather report for Tuesday, December 15. It's Tuesday, and the week is getting going. Here in Shanghai, the day will be grey from start to finish. The warmest part of the day will be 7 degrees, and the coolest 4. There's a real chill in the air today. The chance of rain is 13 percent. The sun goes down at 4:52 this evening, at almost exactly the same time as yesterday. Brrr, it's chilly. Don't forget your scarf! As for tomorrow, expect it to be snowy, with a high of 5 degrees. Still thinking about writing and letters this week. Has anything surprised you? That's your weather report. See you tomorrow!</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 03:54:51 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="356688" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="315792" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
