@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 03:12:32 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:09:30 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello! Lovely to see you. Here is your weather report for Thursday, December 17. It's Thursday, almost the end of the week. Shanghai is going to be covered in clouds today. The high will be 7 degrees, and the low will be 0 degrees. Cold enough for a hat, but not for gloves. There is a 19 percent chance of rain. There are 7 days to go until a special day. Can you guess which one? It's very cold. Please wear your warm coat, hat and gloves! And here's a look ahead: tomorrow will be wet and rainy, with a high of 9 degrees. This week is all about writing and letters. What is your favourite part? That's your weather. Have a wonderful day!</description>
-      <itunes:summary>Hello! Lovely to see you. Here is your weather report for Thursday, December 17. It's Thursday, almost the end of the week. Shanghai is going to be covered in clouds today. The high will be 7 degrees, and the low will be 0 degrees. Cold enough for a hat, but not for gloves. There is a 19 percent chance of rain. There are 7 days to go until a special day. Can you guess which one? It's very cold. Please wear your warm coat, hat and gloves! And here's a look ahead: tomorrow will be wet and rainy, with a high of 9 degrees. This week is all about writing and letters. What is your favourite part? That's your weather. Have a wonderful day!</itunes:summary>
-      <pubDate>Thu, 17 Dec 2026 03:12:11 +0800</pubDate>
+      <description>Hello! Ready for today? Here is your weather report for Friday, December 18. Friday at last. One more day and it's the weekend. Today in Shanghai, it will be wet right through the day. It will reach 8 degrees, and drop down to 3 degrees. Cold enough for a hat, but not for gloves. The chance of rain is 100 percent. Here's something to notice: today is almost exactly as warm as yesterday. Two days the same in a row! Pack your umbrella and your wellies! As for tomorrow, expect it to be a proper wet one, with a high of 8 degrees. Think about writing and letters today. Would you like to know more about it? That's your weather. Have a wonderful day!</description>
+      <itunes:summary>Hello! Ready for today? Here is your weather report for Friday, December 18. Friday at last. One more day and it's the weekend. Today in Shanghai, it will be wet right through the day. It will reach 8 degrees, and drop down to 3 degrees. Cold enough for a hat, but not for gloves. The chance of rain is 100 percent. Here's something to notice: today is almost exactly as warm as yesterday. Two days the same in a row! Pack your umbrella and your wellies! As for tomorrow, expect it to be a proper wet one, with a high of 8 degrees. Think about writing and letters today. Would you like to know more about it? That's your weather. Have a wonderful day!</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 08:09:25 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="333648" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="340128" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
