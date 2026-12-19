@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 08:05:03 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:42:23 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello there! Let's get started. Happy weekend! Welcome to your weather report for Saturday, December 19. Saturday! No school and no hurry today. Shanghai is going to be damp with light drizzle today. The high will be 8 degrees, and the low will be 4 degrees. Cold enough for a hat, but not for gloves. The chance of rain is 100 percent. The sun goes down at 4:54 this evening, at almost exactly the same time as yesterday. Pack your umbrella and your wellies! As for tomorrow, expect it to be damp with light drizzle, with a high of 7 degrees. Something to think about: what is your favourite kind of weather, and why? And that's the weather. Have a brilliant day!</description>
-      <itunes:summary>Hello there! Let's get started. Happy weekend! Welcome to your weather report for Saturday, December 19. Saturday! No school and no hurry today. Shanghai is going to be damp with light drizzle today. The high will be 8 degrees, and the low will be 4 degrees. Cold enough for a hat, but not for gloves. The chance of rain is 100 percent. The sun goes down at 4:54 this evening, at almost exactly the same time as yesterday. Pack your umbrella and your wellies! As for tomorrow, expect it to be damp with light drizzle, with a high of 7 degrees. Something to think about: what is your favourite kind of weather, and why? And that's the weather. Have a brilliant day!</itunes:summary>
-      <pubDate>Sat, 19 Dec 2026 08:04:56 +0800</pubDate>
+      <description>Hello! Happy weekend! A whole day to play. Let's find out what the weather is like on this Sunday, December 20. Sunday. A slow and cosy sort of day. In Shanghai today, expect it to be a little bit rainy. It will reach 7 degrees, and drop down to 0 degrees. Cold enough for a hat, but not for gloves. Rain is about 100 percent likely today. Did you know today is day 354 of the year? There are 11 days to go until the new one. Don't forget your umbrella today! As for tomorrow, expect it to be cloudy with hardly any sun, with a high of 6 degrees. Here's a question: what did you dream about last night? That's your weather. Have a wonderful day!</description>
+      <itunes:summary>Hello! Happy weekend! A whole day to play. Let's find out what the weather is like on this Sunday, December 20. Sunday. A slow and cosy sort of day. In Shanghai today, expect it to be a little bit rainy. It will reach 7 degrees, and drop down to 0 degrees. Cold enough for a hat, but not for gloves. Rain is about 100 percent likely today. Did you know today is day 354 of the year? There are 11 days to go until the new one. Don't forget your umbrella today! As for tomorrow, expect it to be cloudy with hardly any sun, with a high of 6 degrees. Here's a question: what did you dream about last night? That's your weather. Have a wonderful day!</itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 07:42:08 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="338256" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="349344" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
