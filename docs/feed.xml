@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 08:08:05 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:20:48 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello there! Let's find out what the weather is like on this Monday, December 21. It's Monday, the start of a brand new week. Here in Shanghai, the day will be dull and cloudy. It will reach 6 degrees, and drop down to -2 degrees. Cold enough for a hat, but not for gloves. You probably won't need a raincoat today. There are 3 days to go until a special day. Can you guess which one? Wrap up warm today, with a big coat and cosy gloves! And here's a look ahead: tomorrow will be grey from start to finish, with a high of 12 degrees. This week our theme is looking back. Think about one thing you learned this year. And that's it for today's weather. Have a lovely time!</description>
-      <itunes:summary>Hello there! Let's find out what the weather is like on this Monday, December 21. It's Monday, the start of a brand new week. Here in Shanghai, the day will be dull and cloudy. It will reach 6 degrees, and drop down to -2 degrees. Cold enough for a hat, but not for gloves. You probably won't need a raincoat today. There are 3 days to go until a special day. Can you guess which one? Wrap up warm today, with a big coat and cosy gloves! And here's a look ahead: tomorrow will be grey from start to finish, with a high of 12 degrees. This week our theme is looking back. Think about one thing you learned this year. And that's it for today's weather. Have a lovely time!</itunes:summary>
-      <pubDate>Mon, 21 Dec 2026 08:08:01 +0800</pubDate>
+      <description>Hi there! It's Tuesday, December 22. Time for the weather! Tuesday already. Well done for a good start! Shanghai is going to be covered in clouds today. The high will be 13 degrees, and the low will be 0 degrees. Cold enough for a hat, but not for gloves. Rain is very unlikely today. Here's something to notice: today is about 7 degrees warmer than yesterday. Do you think you can feel it? Wrap up warm today, with a big coat and cosy gloves! Looking ahead to tomorrow, it will be drizzly, reaching 13 degrees. Keep looking back in mind today. That's all from the weather desk. Enjoy your day!</description>
+      <itunes:summary>Hi there! It's Tuesday, December 22. Time for the weather! Tuesday already. Well done for a good start! Shanghai is going to be covered in clouds today. The high will be 13 degrees, and the low will be 0 degrees. Cold enough for a hat, but not for gloves. Rain is very unlikely today. Here's something to notice: today is about 7 degrees warmer than yesterday. Do you think you can feel it? Wrap up warm today, with a big coat and cosy gloves! Looking ahead to tomorrow, it will be drizzly, reaching 13 degrees. Keep looking back in mind today. That's all from the weather desk. Enjoy your day!</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 02:20:34 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="330336" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="316944" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
