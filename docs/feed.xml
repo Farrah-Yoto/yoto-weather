@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 00:05:38 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:01:51 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello! Lovely to see you. It's Christmas Eve. Father Christmas is on his way! Here's your weather for Thursday, December 24. It's Thursday, almost the end of the week. Here in Shanghai, the day will be a rainy sort of day. It will reach 10 degrees, and drop down to 5 degrees. A bit parky today, as they say. The chance of rain is 84 percent. Did you know today is day 358 of the year? There are 7 days to go until the new one. Don't forget your umbrella today! As for tomorrow, expect it to be a little bit rainy, with a high of 8 degrees. What would you tell a friend about looking back? That's your weather. Have a wonderful day!</description>
-      <itunes:summary>Hello! Lovely to see you. It's Christmas Eve. Father Christmas is on his way! Here's your weather for Thursday, December 24. It's Thursday, almost the end of the week. Here in Shanghai, the day will be a rainy sort of day. It will reach 10 degrees, and drop down to 5 degrees. A bit parky today, as they say. The chance of rain is 84 percent. Did you know today is day 358 of the year? There are 7 days to go until the new one. Don't forget your umbrella today! As for tomorrow, expect it to be a little bit rainy, with a high of 8 degrees. What would you tell a friend about looking back? That's your weather. Have a wonderful day!</itunes:summary>
-      <pubDate>Thu, 24 Dec 2026 00:05:21 +0800</pubDate>
+      <description>Hello! Ready for today? Merry Christmas! Welcome to your weather report for Friday, December 25. It's Friday. The weekend is very nearly here! In Shanghai today, expect it to be drizzly. It will reach 8 degrees, and drop down to 2 degrees. There's a real chill in the air today. There is a 100 percent chance of rain. There are 6 days to go until a special day. Can you guess which one? Remember to take an umbrella with you! Looking ahead to tomorrow, it will be overcast, reaching 2 degrees. Still thinking about looking back this week. Has anything surprised you? That's your weather. Have a wonderful day!</description>
+      <itunes:summary>Hello! Ready for today? Merry Christmas! Welcome to your weather report for Friday, December 25. It's Friday. The weekend is very nearly here! In Shanghai today, expect it to be drizzly. It will reach 8 degrees, and drop down to 2 degrees. There's a real chill in the air today. There is a 100 percent chance of rain. There are 6 days to go until a special day. Can you guess which one? Remember to take an umbrella with you! Looking ahead to tomorrow, it will be overcast, reaching 2 degrees. Still thinking about looking back this week. Has anything surprised you? That's your weather. Have a wonderful day!</itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 09:01:46 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="339984" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="324432" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
