@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 08:32:45 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:34:31 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello there! It's Monday, December 28. Time for the weather! It's Monday, the start of a brand new week. Looking outside in Shanghai, today will be bright as anything. Temperatures will go up to 9 degrees, with a low of -2. A bit parky today, as they say. There is almost no chance of rain today. Did you know today is day 362 of the year? There are 3 days to go until the new one. It's very cold. Please wear your warm coat, hat and gloves! As for tomorrow, expect it to be overcast, with a high of 10 degrees. This week we are looking out for frost. See if you can find any on a window or on the grass. That's your weather. Have a wonderful day!</description>
-      <itunes:summary>Hello there! It's Monday, December 28. Time for the weather! It's Monday, the start of a brand new week. Looking outside in Shanghai, today will be bright as anything. Temperatures will go up to 9 degrees, with a low of -2. A bit parky today, as they say. There is almost no chance of rain today. Did you know today is day 362 of the year? There are 3 days to go until the new one. It's very cold. Please wear your warm coat, hat and gloves! As for tomorrow, expect it to be overcast, with a high of 10 degrees. This week we are looking out for frost. See if you can find any on a window or on the grass. That's your weather. Have a wonderful day!</itunes:summary>
-      <pubDate>Mon, 28 Dec 2026 08:32:38 +0800</pubDate>
+      <description>Hi there! Let's find out what the weather is like on this Tuesday, December 29. It's Tuesday, and the week is getting going. Here in Shanghai, the day will be covered in clouds. It will reach 11 degrees, and drop down to -1 degrees. It will feel quite nippy, especially first thing. There is almost no chance of rain today. There are 2 days to go until a special day. Can you guess which one? Brrr, it's chilly. Don't forget your scarf! As for tomorrow, expect it to be overcast, with a high of 13 degrees. One more day of thinking about frost. What stands out? That's your weather. Have a wonderful day!</description>
+      <itunes:summary>Hi there! Let's find out what the weather is like on this Tuesday, December 29. It's Tuesday, and the week is getting going. Here in Shanghai, the day will be covered in clouds. It will reach 11 degrees, and drop down to -1 degrees. It will feel quite nippy, especially first thing. There is almost no chance of rain today. There are 2 days to go until a special day. Can you guess which one? Brrr, it's chilly. Don't forget your scarf! As for tomorrow, expect it to be overcast, with a high of 13 degrees. One more day of thinking about frost. What stands out? That's your weather. Have a wonderful day!</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 03:34:03 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="347328" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="320400" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
