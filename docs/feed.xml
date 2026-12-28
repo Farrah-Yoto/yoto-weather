@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 08:19:16 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:32:45 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello! Happy weekend! A whole day to play. Let's find out what the weather is like on this Sunday, December 27. It's Sunday, a good day to rest and get ready for the week. Shanghai is going to be full of sunshine today. Temperatures will go up to 4 degrees, with a low of -4. That's cold enough to make your cheeks go pink. You probably won't need a raincoat today. The sun goes down at 4:58 this evening, at almost exactly the same time as yesterday. Brrr, it's chilly. Don't forget your scarf! And here's a look ahead: tomorrow will be sunny with clear blue skies, with a high of 9 degrees. A question for you: who would you like to give a hug to today? That's your weather report. See you tomorrow!</description>
-      <itunes:summary>Hello! Happy weekend! A whole day to play. Let's find out what the weather is like on this Sunday, December 27. It's Sunday, a good day to rest and get ready for the week. Shanghai is going to be full of sunshine today. Temperatures will go up to 4 degrees, with a low of -4. That's cold enough to make your cheeks go pink. You probably won't need a raincoat today. The sun goes down at 4:58 this evening, at almost exactly the same time as yesterday. Brrr, it's chilly. Don't forget your scarf! And here's a look ahead: tomorrow will be sunny with clear blue skies, with a high of 9 degrees. A question for you: who would you like to give a hug to today? That's your weather report. See you tomorrow!</itunes:summary>
-      <pubDate>Sun, 27 Dec 2026 08:19:03 +0800</pubDate>
+      <description>Hello there! It's Monday, December 28. Time for the weather! It's Monday, the start of a brand new week. Looking outside in Shanghai, today will be bright as anything. Temperatures will go up to 9 degrees, with a low of -2. A bit parky today, as they say. There is almost no chance of rain today. Did you know today is day 362 of the year? There are 3 days to go until the new one. It's very cold. Please wear your warm coat, hat and gloves! As for tomorrow, expect it to be overcast, with a high of 10 degrees. This week we are looking out for frost. See if you can find any on a window or on the grass. That's your weather. Have a wonderful day!</description>
+      <itunes:summary>Hello there! It's Monday, December 28. Time for the weather! It's Monday, the start of a brand new week. Looking outside in Shanghai, today will be bright as anything. Temperatures will go up to 9 degrees, with a low of -2. A bit parky today, as they say. There is almost no chance of rain today. Did you know today is day 362 of the year? There are 3 days to go until the new one. It's very cold. Please wear your warm coat, hat and gloves! As for tomorrow, expect it to be overcast, with a high of 10 degrees. This week we are looking out for frost. See if you can find any on a window or on the grass. That's your weather. Have a wonderful day!</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 08:32:38 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="346032" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="347328" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
