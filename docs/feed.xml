@@ -8,7 +8,7 @@
     <atom:link href="https://farrah-yoto.github.io/yoto-weather/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-gb</language>
     <description>A short, friendly English weather report every morning.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 00:52:14 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:40:40 +0800</lastBuildDate>
     <itunes:author>Family</itunes:author>
     <itunes:summary>A short, friendly English weather report every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,11 +21,11 @@
     <itunes:image href="https://farrah-yoto.github.io/yoto-weather/cover.jpg"/>
     <item>
       <title>Daily Weather</title>
-      <description>Hello, and welcome! Welcome to your weather report for Wednesday, December 30. Wednesday. We are halfway through the week! Today in Shanghai, it will be overcast. The warmest part of the day will be 14 degrees, and the coolest 4. A bit parky today, as they say. There is almost no chance of rain today. Here's something to notice: today is about 3 degrees warmer than yesterday. Do you think you can feel it? Brrr, it's chilly. Don't forget your scarf! And here's a look ahead: tomorrow will be drizzly, with a high of 11 degrees. Remember, our theme this week is frost. What have you noticed today? That's your weather report. See you tomorrow!</description>
-      <itunes:summary>Hello, and welcome! Welcome to your weather report for Wednesday, December 30. Wednesday. We are halfway through the week! Today in Shanghai, it will be overcast. The warmest part of the day will be 14 degrees, and the coolest 4. A bit parky today, as they say. There is almost no chance of rain today. Here's something to notice: today is about 3 degrees warmer than yesterday. Do you think you can feel it? Brrr, it's chilly. Don't forget your scarf! And here's a look ahead: tomorrow will be drizzly, with a high of 11 degrees. Remember, our theme this week is frost. What have you noticed today? That's your weather report. See you tomorrow!</itunes:summary>
-      <pubDate>Wed, 30 Dec 2026 00:52:00 +0800</pubDate>
+      <description>Hello! Lovely to see you. It's New Year's Eve. Goodbye to this year! Here's your weather for Thursday, December 31. Thursday. Nearly there! Shanghai is going to be damp with light drizzle today. Temperatures will go up to 12 degrees, with a low of 3. Cold enough for a hat, but not for gloves. There is a 43 percent chance of rain. It's a blowy one out there today. The sun goes down at 5:01 this evening, at almost exactly the same time as yesterday. Brrr, it's chilly. Don't forget your scarf! Looking ahead to tomorrow, it will be cloudy with hardly any sun, reaching 3 degrees. This week we are thinking about frost. Anything new today? That's all from the weather desk. Enjoy your day!</description>
+      <itunes:summary>Hello! Lovely to see you. It's New Year's Eve. Goodbye to this year! Here's your weather for Thursday, December 31. Thursday. Nearly there! Shanghai is going to be damp with light drizzle today. Temperatures will go up to 12 degrees, with a low of 3. Cold enough for a hat, but not for gloves. There is a 43 percent chance of rain. It's a blowy one out there today. The sun goes down at 5:01 this evening, at almost exactly the same time as yesterday. Brrr, it's chilly. Don't forget your scarf! Looking ahead to tomorrow, it will be cloudy with hardly any sun, reaching 3 degrees. This week we are thinking about frost. Anything new today? That's all from the weather desk. Enjoy your day!</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 00:40:23 +0800</pubDate>
       <guid isPermaLink="false">daily-weather</guid>
-      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="337680" type="audio/mpeg"/>
+      <enclosure url="https://farrah-yoto.github.io/yoto-weather/audio/latest.mp3" length="376272" type="audio/mpeg"/>
       <itunes:duration>00:01:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
